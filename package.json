@@ -1,0 +1,12 @@
+{
+  "name": "dr-amir-mosavi-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static academic website for Dr. Amir Mosavi recreated from Google Sites",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

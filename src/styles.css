@@ -1,0 +1,173 @@
+/* Matches Google Sites QualityBasics theme (Light font kit, Blue color kit) */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #212121;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fixed top header bar */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  z-index: 100;
+  background-color: transparent;
+  transition: background-color 0.25s ease;
+}
+
+.site-header.scrolled {
+  background-color: #212121;
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.site-title {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Lato", sans-serif;
+  font-size: 15pt;
+  font-weight: 300;
+  line-height: 1.333;
+  letter-spacing: 0;
+}
+
+.site-title:hover,
+.site-title:focus {
+  opacity: 0.9;
+}
+
+/* Single full-bleed dark-tinted section matching .O13XJf */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 64px;
+  padding-bottom: 60px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-color: #226e93;
+  background-image: url("assets/bg-pattern.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.hero-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #212121;
+  opacity: 0.4;
+}
+
+/* Centered content column matching Google Sites grid (.LS81yb / .tyJCtd) */
+.content-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 544px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.content-column {
+  padding: 0 8px;
+}
+
+.content-column p {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  font-size: 11pt;
+  font-weight: 400;
+  line-height: 1.6667;
+  color: #ffffff;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.content-column p + p {
+  margin-top: 30px;
+}
+
+.content-column p.align-left {
+  text-align: left;
+}
+
+.content-column p.align-center {
+  text-align: center;
+}
+
+/* Preserve verbatim URL text as subtle clickable links */
+.content-column a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.55);
+  text-underline-offset: 2px;
+}
+
+.content-column a:hover,
+.content-column a:focus {
+  color: #49aad4;
+  text-decoration-color: #49aad4;
+}
+
+/* Responsive adjustments matching Google Sites breakpoints */
+@media (max-width: 767px) {
+  .site-title {
+    font-size: 14pt;
+  }
+
+  .hero-section {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 479px) {
+  .site-title {
+    font-size: 13pt;
+  }
+
+  .hero-section {
+    padding-top: 56px;
+    padding-bottom: 30px;
+  }
+
+  .content-container {
+    padding: 0 12px;
+  }
+
+  .content-column {
+    padding: 0 4px;
+  }
+
+  .content-column p + p {
+    margin-top: 24px;
+  }
+}
